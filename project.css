@@ -1,0 +1,257 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.fast_food{
+    background-image: url(img/img1.jpg);
+    height:750px;
+
+
+}
+/* body{
+    background-image: url(img/img1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+
+.kaviya_header{
+    display: flex;
+    background-color: none;  
+    padding: 30px;
+  
+}
+
+.logos h1{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    gap: 20px;
+}
+.logo_submenu
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 180px;
+    margin-left: 200px;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.menus ul{
+    color: white;
+    display: flex;
+    list-style-type: none;
+    gap:50px;
+    justify-content: center;
+    align-items: center;
+}
+.submenu{
+    display: none;
+    position: absolute;
+    color: antiquewhite;
+}
+.submenu ul{
+    justify-content: center;
+    display: block;
+    position: absolute;
+    align-items: center;
+}
+.submenu ul li{
+    margin:10px;
+    padding: 10px;
+    background-color: black;
+    width: 100px;
+    align-items: center;
+}
+.book_table{
+    position: relative;
+}
+.book_table:hover .submenu{
+    display: block;
+
+}
+
+
+.logo_and_menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:120px;
+}
+.image{
+     display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 20px;
+    
+}
+.image li{
+    list-style-type: none;
+}
+
+.image_and_butt
+{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.but button{
+    background-color: orange;
+    border-radius: 25px;
+    color: white;
+    width: 150px;
+    height: 45px;
+}
+.food_content{
+    text-align: center;
+}
+.food_content p{
+    color: white;
+    background-color: none;
+}
+.food_content p:nth-child(1){
+    font-size: 40px;
+    font-weight: 700px;
+    font-family: 'Dancing Script', cursive;
+    padding-right: 700px;
+    padding-top: 100px;
+
+}
+.food_content p:nth-child(2){
+    font-size: 20px;
+    font-weight: 750px;
+    width:650px;
+    /* text-align: center; */
+    margin: 50px 0px 0px 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* justify-content: space-evenly; */
+}
+.food_button{
+    padding-left: 200px;
+}
+.food_button button{
+    background-color: orange;
+    border-radius: 25px;
+    color: white;
+    width: 150px;
+    height: 45px;  
+}
+
+.offers1{
+    background-color: black;
+    display: flex;
+    padding: 30px 50px ;
+    margin: 55px;
+    height: 215px;
+    text-align: center;
+    width: 555px;
+
+}
+.box1 h1{
+    color: white;
+    padding: 20px 0px 0px 0px;
+    font-size: 40px;
+    
+}
+.box1 p{
+    color: white;
+    padding: 10px 0px;
+}
+.box1 button{
+    background-color: orange;
+    border-radius: 25px;
+    color: white;
+    width: 100px;
+    height: 35px; 
+
+}
+.img1 img{
+    border-radius: 100px;
+    width: 165px;
+    height: 165px;
+    border-color: orange;
+}
+
+.offers2{
+    background-color: black;
+    display: flex;
+    padding: 30px 50px ;
+    margin: 55px;
+    height: 215px;
+    text-align: center;
+    width: 555px;
+    
+
+}
+.box2 h1{
+    color: white;
+    padding: 20px 0px 0px 20px;
+    
+}
+.box2 p{
+    color: white;
+    padding: 10px 10px;
+
+}
+
+.box2 button{
+    background-color: orange;
+    border-radius: 25px;
+    color: white;
+    width: 100px;
+    height: 35px;     
+
+}
+.img2 img{
+    border-radius: 100px;
+    width: 165px;
+    height: 165px;
+    border-color: orange;
+    border: 5px solid;
+}
+.tastypizza{
+    display: flex;
+    padding: 100px;
+}
+
+.regform{ 
+    margin: 0px 0px 0px 180px;
+}
+.regform h1{
+    padding:0px 0px 10px 0px ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.regform input{
+    margin: 10px;
+    height: 40px;
+    width: 500px; 
+    padding: 0px 0px 0px 20px; 
+}
+.regform button{
+    background-color: orange;
+    border-radius: 25px;
+    color: white;
+    width: 100px;
+    height: 35px;  
+}
+.tablemap{
+    display: flex;
+}
+.map{
+    margin: 10px 30px 500px 100px;
+    /* height: 10px;
+    width: 50px; */
+}
+
+
+
+
+
+
